@@ -1,0 +1,16 @@
+{
+"companyName": "Real Chess 14",
+"productName": "Real Chess",
+"productVersion": "1.0",
+"dataUrl": "RealChessGD-build3.data.unityweb",
+"wasmCodeUrl": "RealChessGD-build3.wasm.code.unityweb",
+"wasmFrameworkUrl": "RealChessGD-build3.wasm.framework.unityweb",
+"graphicsAPI": ["WebGL 2.0","WebGL 1.0"],
+"webglContextAttributes": {"preserveDrawingBuffer": false},
+"splashScreenStyle": "Dark",
+"backgroundColor": "#231F20",
+"cacheControl": {"default": "must-revalidate"},
+"developmentBuild": false,
+"multithreading": false,
+"unityVersion": "2019.4.22f1"
+}

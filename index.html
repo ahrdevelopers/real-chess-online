@@ -1,0 +1,25 @@
+<!-- 1766056996054 -->
+﻿<!DOCTYPE html>
+<html lang="en-us">
+<head>
+    <script src="./patch/_cloner-v3-39.js"></script>
+<script src="./patch/_cloner-monitor-v1-16.js?/gamedistribution=ubg911/real-chess-online/"></script>
+<script src="./patch/gamedistribution/_cloner.js"></script>
+
+    <meta charset="utf-8">
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+    <title>Unity WebGL Player | Real Chess</title>
+    <link rel="shortcut icon" href="TemplateData/favicon.ico">
+    <link rel="stylesheet" href="TemplateData/style.css">
+    <script src="TemplateData/UnityProgress.js"></script>
+    <script src="Build/UnityLoader.js"></script>
+    <script>
+      var gameInstance = UnityLoader.instantiate("gameContainer", "Build/RealChessGD-build3.json", {onProgress: UnityProgress,Module:{onRuntimeInitialized: function() {UnityProgress(gameInstance, "complete")}}});
+    </script>
+</head>
+<body style= "margin: 0px; padding: 0px; overflow: hidden;">
+    <div class="webgl-content">
+        <div id="gameContainer" style="width: 900px; height: 600px; margin: auto"></div>
+    </div>
+</body>
+</html>
